@@ -16,7 +16,8 @@ use App\Http\Controllers\HomeController as Home;
 
 Route::view('/', 'index')->name('home');
 Route::view('/ABC-Policy', 'abc_policy')->name('abc_policy');
-Route::view('/Safty-Policy', 'safty_policy')->name('safty_policy');
+Route::view('/Work-Health-and-Safety-Policy', 'safty_policy')->name('safty_policy');
+Route::redirect('/Safty-Policy', '/Work-Health-and-Safety-Policy', 301);
 Route::view('/Data-Privacy-Policy', 'data_privacy')->name('data_privacy');
 Route::view('/Terms-and-Conditions', 'terms_and_conditions')->name('terms_and_conditions');
 Route::view('/Sustainability', 'Sustainability')->name('Sustainability');
