@@ -16,10 +16,8 @@
                     <hr class="white w-75 mx-auto">
                 </div>
                 <div class="col-12">
+                    <h4 class="circled-title">{{__('Effective Date: 1 December 2026')}}</h4>
                     <ul>
-                        <li>
-                            <strong>{{__('Effective date')}}</strong> {{__('1 December 2026')}}
-                        </li>
                         <li>
                             {{__('SPLENDID A D S MARKETING CONSULTANCIES LLC and its regional affiliates are committed to preventing work-related injury and illness and protecting the physical and mental health of people affected by our work. This policy applies to our operations in the United Arab Emirates, Saudi Arabia, Türkiye and Egypt. We follow applicable local laws, venue rules and permit conditions and apply any stricter safety requirement that is consistent with applicable law.')}}
                         </li>

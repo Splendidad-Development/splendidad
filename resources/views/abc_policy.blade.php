@@ -16,7 +16,7 @@
                     <hr class="white w-75 mx-auto">
                 </div>
                 <div class="col-12">
-                    <p><strong>{{__('Effective date')}}</strong> {{__('1 December 2026')}}</p>
+                    <h4 class="circled-title">{{__('Effective Date: 1 December 2026')}}</h4>
                     <p>{{__('SPLENDID A D S MARKETING CONSULTANCIES LLC and its regional affiliates conduct business on the merits of their work. We prohibit bribery and corruption in dealings with public and private organizations. This policy applies to our directors, employees and anyone acting on our behalf in the United Arab Emirates, Saudi Arabia, Türkiye and Egypt, and wherever we carry out work. We require third parties acting for us to follow equivalent standards. Applicable laws, sector codes and client requirements may impose stricter limits.')}}</p>
                 </div>
                 <div class="col-12">
