@@ -20,6 +20,7 @@ Route::view('/Safty-Policy', 'safty_policy')->name('safty_policy');
 Route::view('/Data-Privacy-Policy', 'data_privacy')->name('data_privacy');
 Route::view('/Terms-and-Conditions', 'terms_and_conditions')->name('terms_and_conditions');
 Route::view('/Sustainability', 'Sustainability')->name('Sustainability');
+Route::view('/Blueprint', 'blueprint')->name('blueprint');
 Route::view('/ipad-camera-test', 'ipad-camera-test')->name('ipad-camera-test');
 
 Route::view('/contact-us', 'contact')->name('contact');

@@ -90,6 +90,11 @@
                                 {{__('Sustainability')}}
                             </a>
                         </li>
+                        <li class="nav-item">
+                            <a href="{{route('blueprint')}}" class="nav-link">
+                                {{__('Blueprint')}}
+                            </a>
+                        </li>
                     </ul>
                 </div>
             </div>

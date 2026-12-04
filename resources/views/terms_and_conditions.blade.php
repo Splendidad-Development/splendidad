@@ -47,7 +47,7 @@
                 <div class="col-12">
                     <h5>{{__('Contact')}}</h5>
                     <p>{{__('For general website enquiries, use the contact details on the relevant website or email')}} <a href="mailto:info@splendidad.com">info@splendidad.com</a>.</p>
-                    <p>{{__('The Dubai office of SPLENDID A D S MARKETING CONSULTANCIES LLC is at Office 2103, Level 21, Al Habtoor Business Tower, The Walk, Marsa Dubai – JBR, P.O. Box 10344, Dubai, United Arab Emirates.')}} {{__('You can reach the office at')}} <a href="tel:+97144096899" dir="ltr">+971 4 409 6899</a> {{__('or')}} <a href="mailto:splendid.uae@splendidad.com">splendid.uae@splendidad.com</a>.</p>
+                    <p>{{__('The Dubai office of SPLENDID A D S MARKETING CONSULTANCIES LLC is at Office 2103, Level 21, Al Habtoor Business Tower, The Walk, Marsa Dubai – JBR, P.O. Box 29805, Dubai, United Arab Emirates.')}} {{__('You can reach the office at')}} <a href="tel:+97144096899" dir="ltr">+971 4 409 6899</a> {{__('or')}} <a href="mailto:splendid.uae@splendidad.com">splendid.uae@splendidad.com</a>.</p>
                     <p>{{__('For privacy enquiries, email')}} <a href="mailto:privacy@splendidad.com">privacy@splendidad.com</a>. {{__('Read how we handle personal data in our')}} <a href="https://www.splendidad.com/Data-Privacy-Policy">{{__('Privacy Policy')}}</a>.</p>
                 </div>
             </div>

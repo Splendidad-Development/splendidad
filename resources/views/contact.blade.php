@@ -161,6 +161,12 @@ Dubai, United Arab Emirates')}}
                         </div>
                     </div>
                     <div class="col-12">
+                        <p class="small text-white-50 mb-3">
+                            {{__('SPLENDID uses the details you submit to respond and direct your enquiry to the right team. Keep patient information, payment details and confidential files out of this form.')}}
+                            {{__('Read our')}} <a href="{{route('data_privacy')}}" class="text-orange">{{__('Privacy Policy')}}</a>.
+                        </p>
+                    </div>
+                    <div class="col-12">
                         <button class="btn btn-filled w-50 mx-auto" type="submit">
                             {{__('Send')}}
                         </button>

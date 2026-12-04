@@ -37,7 +37,7 @@
                     <p>
                         <strong>{{__('UAE office')}}</strong><br>
                         {{__('Office 2103, Level 21, Al Habtoor Business Tower')}}<br>
-                        {{__('The Walk, Marsa Dubai – JBR, P.O. Box 10344')}}<br>
+                        {{__('The Walk, Marsa Dubai – JBR, P.O. Box 29805')}}<br>
                         {{__('Dubai, United Arab Emirates')}}
                     </p>
                     <p>
@@ -162,7 +162,7 @@
                     <p>
                         <strong>{{__('Veri sorumlusu')}}</strong><br>
                         SPLENDID A D S MARKETING CONSULTANCIES LLC<br>
-                        {{__('Office 2103, Level 21, Al Habtoor Business Tower, The Walk, Marsa Dubai – JBR, P.O. Box 10344, Dubai, Birleşik Arap Emirlikleri')}}<br>
+                        {{__('Office 2103, Level 21, Al Habtoor Business Tower, The Walk, Marsa Dubai – JBR, P.O. Box 29805, Dubai, Birleşik Arap Emirlikleri')}}<br>
                         <a href="mailto:privacy@splendidad.com">privacy@splendidad.com</a> · <a href="tel:+97144096899" dir="ltr">+971 4 409 6899</a>
                     </p>
                     <p>{{__('Yerel bir SPLENDID kuruluşu belirli bir internet sitesi veya faaliyet kapsamında veri sorumlusu ise kuruluşun kimliği ve iletişim bilgileri ilgili aydınlatma metninde belirtilir.')}}</p>
