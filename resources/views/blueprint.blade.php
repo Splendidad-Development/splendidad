@@ -24,7 +24,7 @@
                         <strong>{{__('Dubai office · SPLENDID A D S MARKETING CONSULTANCIES LLC')}}</strong><br>
                         {{__('Office 2103, Level 21, Al Habtoor Business Tower')}}<br>
                         {{__('The Walk, Marsa Dubai – JBR')}}<br>
-                        {{__('P.O. Box 10344, Dubai, United Arab Emirates')}}
+                        {{__('P.O. Box 29805, Dubai, United Arab Emirates')}}
                     </p>
                     <p><a href="tel:+97144096899" dir="ltr">+971 4 409 6899</a> · {{__('Fax')}} <span dir="ltr">+971 4 431 7027</span> · <a href="mailto:splendid.uae@splendidad.com">splendid.uae@splendidad.com</a></p>
                 </div>

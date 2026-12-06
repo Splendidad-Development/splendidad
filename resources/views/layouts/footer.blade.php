@@ -92,7 +92,7 @@
                         </li>
                         <li class="nav-item">
                             <a href="{{route('blueprint')}}" class="nav-link">
-                                {{__('Blueprint')}}
+                                {{__('Corporate Blueprint')}}
                             </a>
                         </li>
                     </ul>
