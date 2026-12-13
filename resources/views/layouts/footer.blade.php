@@ -56,7 +56,7 @@
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" data-bs-toggle="modal" data-bs-target="#join-modal" href="#">
+                            <a class="nav-link" href="https://hr.forms.splendidvault.site/" target="_blank" rel="noopener">
                                 {{__('Join us')}}
                             </a>
                         </li>
